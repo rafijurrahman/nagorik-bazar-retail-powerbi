@@ -2,7 +2,7 @@
   <img src="assets/logo.png" alt="Nagorik Bazar logo (fictional brand)" width="220" />
 </p>
 
-# Nagorik Bazar Retail Sales Performance (Sample Data Project)
+# Nagorik Bazar Retail Sales Performance
 
 ## Business Problem
 
